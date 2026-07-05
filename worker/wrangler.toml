@@ -1,0 +1,10 @@
+name = "bookmarks-proxy"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# GitHub Pagesで公開するフロントエンドのオリジンに合わせて変更してください
+ALLOWED_ORIGIN = "https://your-github-username.github.io"
+
+# API_TOKEN はここには書かず、以下のコマンドでSecretとして設定してください:
+#   wrangler secret put API_TOKEN
